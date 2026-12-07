@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Kora",
+  "description": "Precision-built bespoke modular kitchens, wardrobes, and architectural joinery crafted in matte obsidian, BWP marine ply, and brushed bronze.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

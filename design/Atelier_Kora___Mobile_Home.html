@@ -1,0 +1,543 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier Kora — Bespoke Modular Kitchens &amp; Wardrobes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="857ccb73513f684f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'matte-obsidian': '#0A0A0A',
+        'surface': '#0A0A0A',
+        'surface-container-low': '#121212',
+        'surface-container': '#181717',
+        'surface-container-high': '#222020',
+        'on-surface': '#F3F0EF',
+        'on-surface-muted': '#ADABAA',
+        'brushed-bronze': '#B89365',
+        'on-brushed-bronze': '#0A0A0A',
+        'bronze-subtle': '#2A1800',
+        'on-bronze-subtle': '#E8C08E',
+        'emerald': '#006D41',
+        'on-emerald': '#FFFFFF',
+        'outline': '#2E2C2B',
+        'outline-strong': '#4F453B',
+        'error': '#DE3730',
+        'on-error': '#070707',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'panel-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'panel-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-matte-obsidian text-on-surface font-body antialiased selection:bg-brushed-bronze selection:text-on-brushed-bronze">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-matte-obsidian relative pb-20">
+
+    <!-- 1. Sticky Minimal Header -->
+    <header class="sticky top-0 z-40 bg-matte-obsidian border-b border-outline px-page-margin h-14 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5" aria-label="Atelier Kora Home">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="shrink-0">
+          <rect x="1" y="1" width="22" height="22" stroke="#B89365" stroke-width="1.5"></rect>
+          <path d="M7 1V23M7 12H17M17 1V12" stroke="#F3F0EF" stroke-width="1.5"></path>
+        </svg>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest text-on-surface">Atelier Kora</span>
+      </a>
+
+      <!-- COMPONENT: button-primary-pill -->
+      <a href="#catalogue" data-component-id="button-primary-pill" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-brushed-bronze text-on-brushed-bronze px-4 py-2 rounded-full font-label text-label-sm uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-on-bronze-subtle">
+        <span data-design-text-token="label-sm">Book Visit</span>
+      </a>
+    </header>
+
+    <main id="top">
+      <!-- 2. Full-Bleed Edge-to-Edge Hero (85% screen height) -->
+      <section class="relative w-full overflow-hidden flex flex-col justify-end border-b border-outline" style="min-height: 85vh;">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDeG24KPPM5LJix1-gysG8s_MtRwhUDmfly7w0Zqm7lBy3BMMLVZdoN-tdiaYF3x1vH34QpW1tyWEsBdk6es5Zn7A5ZS2L4mhVZ_NHRux6miVATSSybLCHqFR7MrKBeub8ZlW0yUgQGy54ZbwRhw8vVLIB6hRRrUTC1fcbT7jRUZFNZys39MusDr8iJwVYR7EnQBmO0_Y8NY76X3IbQITPq-goKaOFOKOsEJ6RfHo91lD8E68YP" alt="Luxury dark modular kitchen in matte obsidian and brushed bronze" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="f28826da70dc9153===../../images/hero_kitchen.jpg">
+        <div class="absolute inset-0 bg-gradient-to-t from-matte-obsidian via-matte-obsidian/70 to-transparent" aria-hidden="true"></div>
+
+        <div class="relative z-10 px-page-margin pb-8 pt-24 flex flex-col gap-5">
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">Precision Built Modular Kitchens &amp; Wardrobes</h1>
+
+          <div class="flex items-center gap-3">
+            <!-- COMPONENT: button-primary -->
+            <a href="#categories" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="flex-1 inline-flex items-center justify-center bg-brushed-bronze text-on-brushed-bronze px-4 py-3.5 rounded-none font-label text-label-lg uppercase tracking-wider text-center whitespace-nowrap transition-colors duration-state-change ease-state-change hover:bg-on-bronze-subtle">
+              <span data-design-text-token="label-lg">Explore Products</span>
+            </a>
+
+            <!-- COMPONENT: button-with-icon -->
+            <a href="#catalogue" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="shrink-0 inline-flex items-center justify-center gap-2 bg-emerald text-on-emerald px-5 py-3.5 rounded-none font-label text-label-lg uppercase tracking-wider text-center whitespace-nowrap transition-opacity duration-state-change ease-state-change hover:opacity-90">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Interactive Category Tab Switcher -->
+      <section id="categories" class="pt-section px-page-margin">
+        <div class="mb-4 flex items-center justify-between">
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Modular Systems</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-brushed-bronze">6 Collections</span>
+        </div>
+
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+          <div role="tablist" aria-label="Modular furniture categories" class="flex items-center overflow-x-auto border-b border-outline gap-6 no-scrollbar mb-5">
+            <button role="tab" id="tab-kitchens" aria-selected="true" aria-controls="panel-kitchens" tabindex="0" data-tab-target="panel-kitchens" class="category-tab shrink-0 pb-3 border-b-2 border-brushed-bronze text-brushed-bronze font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Kitchens</span>
+            </button>
+            <button role="tab" id="tab-wardrobes" aria-selected="false" aria-controls="panel-wardrobes" tabindex="-1" data-tab-target="panel-wardrobes" class="category-tab shrink-0 pb-3 border-b-2 border-transparent text-on-surface-muted hover:text-on-surface font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Wardrobes</span>
+            </button>
+            <button role="tab" id="tab-tv-units" aria-selected="false" aria-controls="panel-tv-units" tabindex="-1" data-tab-target="panel-tv-units" class="category-tab shrink-0 pb-3 border-b-2 border-transparent text-on-surface-muted hover:text-on-surface font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">TV Units</span>
+            </button>
+            <button role="tab" id="tab-bedroom" aria-selected="false" aria-controls="panel-bedroom" tabindex="-1" data-tab-target="panel-bedroom" class="category-tab shrink-0 pb-3 border-b-2 border-transparent text-on-surface-muted hover:text-on-surface font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Bedroom</span>
+            </button>
+            <button role="tab" id="tab-mandir" aria-selected="false" aria-controls="panel-mandir" tabindex="-1" data-tab-target="panel-mandir" class="category-tab shrink-0 pb-3 border-b-2 border-transparent text-on-surface-muted hover:text-on-surface font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Mandir</span>
+            </button>
+            <button role="tab" id="tab-dining" aria-selected="false" aria-controls="panel-dining" tabindex="-1" data-tab-target="panel-dining" class="category-tab shrink-0 pb-3 border-b-2 border-transparent text-on-surface-muted hover:text-on-surface font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Dining</span>
+            </button>
+          </div>
+
+          <!-- Panel 1: Kitchens -->
+          <div role="tabpanel" id="panel-kitchens" aria-labelledby="tab-kitchens" tabindex="0" class="category-panel">
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline rounded-none w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCdH-3BU-1EiNnxtjo7F6ZdbvS741ch2LhGC-JgEfjvYsva1K752VMkSdS2AUy4f7_6FRt-tS-jat0AOT-PF_ZOURvR3VcNyOMQXRiqGHAG5pBZ05O3efVEhQUS3A1WUoRqXqRvsSoeIRc1wiHQlsYwDxQB47CRBkghr8hAKRPsIEqZMg-4qGE1vPP63F0u73FT7eefS1THCftAqiq-yINIdy_JcH79MyAY7QTtMj5hE6ZU2wE" alt="Kora Monolith Modular Kitchen" class="w-full h-56 object-cover" data-stitch-original-src="12796ff285594833===../../images/cat_kitchens.jpg">
+              <div class="p-gutter-md">
+                <header class="mb-3">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mb-1">Kora Monolith Kitchen</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-brushed-bronze">BWP Marine Ply • German Hardware</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted mb-4 text-pretty">
+                  Zero-joint PUR edge-banded matte obsidian shutters with integrated brushed bronze Gola channels and soft-close drawers.
+                </p>
+                <footer>
+                  <a href="#catalogue" class="w-full inline-flex items-center justify-center gap-2 bg-emerald text-on-emerald py-3 px-4 rounded-none font-label text-label-lg uppercase tracking-wider transition-opacity duration-state-change hover:opacity-90">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+
+          <!-- Panel 2: Wardrobes -->
+          <div role="tabpanel" id="panel-wardrobes" aria-labelledby="tab-wardrobes" tabindex="0" class="category-panel hidden">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline rounded-none w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWVMZXytauiO08FJMEWTglw8poHO15RvbZZReQ_3meHIJ2YqRNd34J5lgaJGG3GOPgVGcEk1zhivGUciq1wjcV60fYqSZXRsYKWrXDwnWmrAWqxoBgcBVoqAqqfB9t6ejimlIMbUi8bxou9PMLbQSizdXz2e2qgmHBOavtCRXamqODrsbk45Woi8pN2ngue2Dhn4953HeEekUaVqvZozez-tLOJZIPmUb_s-Qx3DBmSMYPSexe" alt="Vetro Bronze Walk-In Wardrobe" class="w-full h-56 object-cover" data-stitch-original-src="a4eead31ee56cf46===../../images/cat_wardrobes.jpg">
+              <div class="p-gutter-md">
+                <header class="mb-3">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mb-1">Vetro Bronze Wardrobe</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-brushed-bronze">BWP Marine Ply • German Hardware</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted mb-4 text-pretty">
+                  Floor-to-ceiling smoked glass shutters framed in anodized brushed bronze with motion-sensor recessed LED channels.
+                </p>
+                <footer>
+                  <a href="#catalogue" class="w-full inline-flex items-center justify-center gap-2 bg-emerald text-on-emerald py-3 px-4 rounded-none font-label text-label-lg uppercase tracking-wider transition-opacity duration-state-change hover:opacity-90">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+
+          <!-- Panel 3: TV Units -->
+          <div role="tabpanel" id="panel-tv-units" aria-labelledby="tab-tv-units" tabindex="0" class="category-panel hidden">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline rounded-none w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLLM-mCG4U9_sNYvyldEkie2-9JSNfZjn8o9_IRqYozMCqg5HbXi2Z3flbMjYsExrtMrx1d7HLMCffs0JQIIKbw9emhPlI_7xd_hz5mdemqOH5I-4HCbVNuWGS8iwvdYfGYDwD8prv6zuz6lCpUUscPEtx2hAyeP9vpPrltSSJgT0LuRgm4ZM8q1FEBt80p8NpDClmpC0wmSAYzHyQGTlRxgePI25n6UMn91F2ZTg8Aq2Z0Xo" alt="Linear Fluted Media Console" class="w-full h-56 object-cover" data-stitch-original-src="65baf67fdfdc8525===../../images/cat_tv_units.jpg">
+              <div class="p-gutter-md">
+                <header class="mb-3">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mb-1">Linear Fluted Media Wall</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-brushed-bronze">BWP Marine Ply • German Hardware</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted mb-4 text-pretty">
+                  Cantilevered charcoal veneer console with acoustic fluted wall paneling and concealed cable raceways.
+                </p>
+                <footer>
+                  <a href="#catalogue" class="w-full inline-flex items-center justify-center gap-2 bg-emerald text-on-emerald py-3 px-4 rounded-none font-label text-label-lg uppercase tracking-wider transition-opacity duration-state-change hover:opacity-90">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+
+          <!-- Panel 4: Bedroom -->
+          <div role="tabpanel" id="panel-bedroom" aria-labelledby="tab-bedroom" tabindex="0" class="category-panel hidden">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline rounded-none w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDM4HGzia1WpC4QLdxPOuV5cdCZMKiKCMSVOQOQisDtqxsDJi2M78g_-ZxVDzFgefhf94mAy-IJ8O_IxK1yxn84MWWhDx0oeYrhj8rkZV26Xlyxv9uSQSkMoO64sf3aHBqlp4lmKlGAqQpdIfP3yng_pf_r8CDPoZNAGYg7_HRQqYCKZ5OYE40dSg9HvTIJ5SWnMaSc1APiPwh9DGCxolqAXNjkNJBuvKbOeObC7Igy5DoMeg" alt="Nocturne Architectural Bedroom Suite" class="w-full h-56 object-cover" data-stitch-original-src="386b90ed3ab5cffd===../../images/cat_bedroom.jpg">
+              <div class="p-gutter-md">
+                <header class="mb-3">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mb-1">Nocturne Suite Panelling</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-brushed-bronze">BWP Marine Ply • German Hardware</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted mb-4 text-pretty">
+                  Full-width upholstered and matte laminate headboard wall with floating bedside drawers and bronze trim.
+                </p>
+                <footer>
+                  <a href="#catalogue" class="w-full inline-flex items-center justify-center gap-2 bg-emerald text-on-emerald py-3 px-4 rounded-none font-label text-label-lg uppercase tracking-wider transition-opacity duration-state-change hover:opacity-90">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+
+          <!-- Panel 5: Mandir -->
+          <div role="tabpanel" id="panel-mandir" aria-labelledby="tab-mandir" tabindex="0" class="category-panel hidden">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline rounded-none w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjWO7Io3byN2_a4jaqN5EKQ7pZ6Pq1uKxIvNa3bfvNVAf3tSKEYjvuJj9IgFNFLiCEMkoa7tcmEZRYn1oXzvqLDIK7dYdkZc4INUF7Gs_Vx3nJEcDxBodZCQxBzc00brmvsFRfelYZ7rj5AJ0RxsybdUW4XGXmZmNaq2qbTL-PdfCceD1QMDfMRpyVh6-B3Gj2n_d-BfEvgrQEemYOcRU5m_VE4vAJlf7LjkETuRucEW-OpQ" alt="Sanctum Bronze Jaali Mandir" class="w-full h-56 object-cover" data-stitch-original-src="7b950fc0980b3d24===../../images/cat_mandir.jpg">
+              <div class="p-gutter-md">
+                <header class="mb-3">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mb-1">Sanctum Jaali Mandir</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-brushed-bronze">BWP Marine Ply • German Hardware</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted mb-4 text-pretty">
+                  CNC-cut brushed bronze lattice doors with backlit stone backdrop and concealed pooja storage drawers.
+                </p>
+                <footer>
+                  <a href="#catalogue" class="w-full inline-flex items-center justify-center gap-2 bg-emerald text-on-emerald py-3 px-4 rounded-none font-label text-label-lg uppercase tracking-wider transition-opacity duration-state-change hover:opacity-90">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+
+          <!-- Panel 6: Dining -->
+          <div role="tabpanel" id="panel-dining" aria-labelledby="tab-dining" tabindex="0" class="category-panel hidden">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline rounded-none w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC9deSbbSayHHWHDU-l5WxxTadsr5OZd5w3k_hh3q6ni5RvoS2x0PV1n9laHyAI-HV0Nu9D7cP0TkfDMVIl7Y8GG54iZ45EuqJs9FPqd5sXmR3ucCNIB9e0nUVUbJ6SXxv14a3m6LwVfH_N3mDaENRA5QBlmO8k2RNgMfZqhnQHPnTAwtm0Cf9wc6Zom27GTHwIpXX_YFO7wHKZhBI_UwSd-NOva85p88pcwkNMfZJKw7LciA" alt="Atelier Crockery &amp; Bar Vitrine" class="w-full h-56 object-cover" data-stitch-original-src="1cd5e76abb22ff37===../../images/cat_dining.jpg">
+              <div class="p-gutter-md">
+                <header class="mb-3">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mb-1">Atelier Crockery Vitrine</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-brushed-bronze">BWP Marine Ply • German Hardware</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted mb-4 text-pretty">
+                  Fluted bronze glass display cabinets paired with matte charcoal serving credenzas and stone prep counters.
+                </p>
+                <footer>
+                  <a href="#catalogue" class="w-full inline-flex items-center justify-center gap-2 bg-emerald text-on-emerald py-3 px-4 rounded-none font-label text-label-lg uppercase tracking-wider transition-opacity duration-state-change hover:opacity-90">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Trust & 3-Step Process -->
+      <section class="pt-section">
+        <!-- Compact horizontal trust strip -->
+        <div class="bg-surface-container-low border-y border-outline px-page-margin py-3.5 text-center">
+          <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-brushed-bronze tabular-nums">
+            10+ Years Experience • 5+ Factory Units • 10-Yr Warranty
+          </p>
+        </div>
+
+        <div class="px-page-margin pt-6">
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface mb-4">Factory-Direct Process</h2>
+
+          <div class="grid grid-cols-1 gap-3">
+            <!-- Step 01 -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline p-gutter-md rounded-none">
+              <header class="mb-1.5 flex items-baseline justify-between">
+                <h3 data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-brushed-bronze tabular-nums">01. Laser Measure</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Day 1</span>
+              </header>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted text-pretty">
+                Leica 3D laser site audit captures wall plumbness, MEP points, and beam tolerances to the millimeter.
+              </p>
+            </article>
+
+            <!-- Step 02 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline p-gutter-md rounded-none">
+              <header class="mb-1.5 flex items-baseline justify-between">
+                <h3 data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-brushed-bronze tabular-nums">02. 3D Concept</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Day 5</span>
+              </header>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted text-pretty">
+                Photorealistic renders, hardware BOQ, and physical BWP Ply + laminate swatch kit delivered for sign-off.
+              </p>
+            </article>
+
+            <!-- Step 03 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline p-gutter-md rounded-none">
+              <header class="mb-1.5 flex items-baseline justify-between">
+                <h3 data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-brushed-bronze tabular-nums">03. Factory Install</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Week 4</span>
+              </header>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted text-pretty">
+                German CNC-milled modules arrive flat-packed and are installed dust-free by our in-house master carpenters.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Recent Work & Testimonials -->
+      <section class="pt-section px-page-margin">
+        <div class="mb-4 flex items-center justify-between">
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Recent Work</h2>
+          <a href="#catalogue" class="inline-flex items-center gap-1.5 border border-outline-strong px-3 py-1.5 rounded-none font-label text-label-sm uppercase tracking-wider text-on-surface hover:border-brushed-bronze hover:text-brushed-bronze transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-sm">Instagram</span>
+          </a>
+        </div>
+
+        <!-- 3x2 compact photo grid -->
+        <div class="grid grid-cols-3 gap-2 mb-6">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTgwmlwbgXguX9w4T3okonDafbzq9EFaaO8tDXyEc3GU-Vk97OGd_F3XI6ST-Zw1pVX4idXZ-uV3OLFCVSrUqoeagid6R6-pnDNNAnl_uM3KSYMT-zAjibe8QmHyHRMY2QDTdWYGi3MuUeY20XslM2S-TUcyfHok_7PldD7xi8O5FHtvTth_lAHtIZafsWmtSM1LIaGHKJ_vcNVeKruvxfRpCr05mK5K-UkwYBbynd" alt="Matte obsidian kitchen joinery detail" class="w-full aspect-square object-cover border border-outline" data-stitch-original-src="9cf54e4b67fb96e0===../../images/work_1.jpg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbWjYCsdd-ryystc98YCnJRltgFh2ap_gWWawbTkLKbIwHmJvjrFPHjpLrEeQvPhM6FaYzkWluf09GFTJEPZlBh393oYZYCtD_z0D-ulAPxaQWgA-tvMQLBHyG4GJ6xk3JqZu8-w79fBhsMQ-I_dIN36zd4gMAgIKJoysUp86217e_xXA0AHj2olm3hCkCW0vM4CPiOTLqY-weEb6CQuMgp-8SWgLszT9K7J1PBICS" alt="Smoked glass walk-in wardrobe" class="w-full aspect-square object-cover border border-outline" data-stitch-original-src="449e59ba8a475818===../../images/work_2.jpg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrATdczzRteigh2z2DbcJzTI8tIsmUMI3Ed0t04Py2sW7H6h7WM9E6RlJKyCQPRuZ5hZtvD142VvHsIpFm4KgghsKlwlKpq1laVzAp0JxWbVru8u9h-CP5dy8G1CxxzYUBpPdw7qvCOQ4cMC0WoeC69i1SCMMHUtc84FCYwDJhCSV1AgR17lnbt-ads-d1wyXlfCfd84pKzeLrngWeqXsvMYlhBf8f1OmTcSSbqshh4S" alt="Fluted charcoal TV media wall" class="w-full aspect-square object-cover border border-outline" data-stitch-original-src="35b521d8ba8456be===../../images/work_3.jpg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAkx6lNV_DV9de_-ha5zjTqW6xs-PxYgZ8g9a8W975p68b6NL5eMIrKWVuy1qHCKaLoSSO8u-K62GZGGijWtgc9BOiTeGvYInuCoPT-bKls1FBalr7PjH1em1YhxvMh6gvM2hi-egEI_E2tsTL8IPE9u9cDtE4mJKxmJKk5aBEPOkKLh0qB_ixA5qy3eOlPZTRrhDD0jo1wdQAXkTfrwqpamahBbI44PVMXyk3_0FV0" alt="Dark walnut bedroom headboard wall" class="w-full aspect-square object-cover border border-outline" data-stitch-original-src="5f3ce8989aef395f===../../images/work_4.jpg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAHjelA5_XodRXrShrHzk3BOIWJemiSckYq4Sg2mMUVDdOLqvcPo0oWDTCSdqTgNy8XF505u9enqnytCX667t3jEs4wAdsWo3i5oNEiniD-uV9zvnB7oWcJ4ab--FzjidpCvAP2bKf38CYrekfPSR4KhvKih8vesYbSK4Zu1d4DxLED4h8CYR4fg5mWeY4_IVfrsxgDmsYwPBS_GTQ58XKLzBi7FAts3VCdtg0APDdQ" alt="Stone and bronze home mandir" class="w-full aspect-square object-cover border border-outline" data-stitch-original-src="5f9ae7760fab6078===../../images/work_5.jpg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC2pGzoTbK7XuI16pqAPlrgYJFh_gPVm1E7-0WEdvNzZX9ywoFmMS5_ESd_IVn2HIAnmE_uzWfXF9lVJSb__Lf1qvLEP1TpGxITJ3WQM3mVAME6m_Ucmz6T7HiyRWL4GbO-Pcv8tQS58KDAurInsUeOqqJdODAJwZAeYL4macdizOhzVtTYRx3Y0k7hK6AZdO00-e-WwLYECIJt96mX1FGVb3iqoAr8YFl_2CerN9k" alt="Illuminated modular bar vitrine" class="w-full aspect-square object-cover border border-outline" data-stitch-original-src="ab6359a3a014c1ea===../../images/work_6.jpg">
+        </div>
+
+        <!-- Single swipeable client review card -->
+        <article class="bg-surface-container border border-outline p-gutter-md rounded-none">
+          <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center gap-1 text-brushed-bronze" aria-label="5 out of 5 stars">
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" id="review-prev" aria-label="Previous review" class="w-8 h-8 inline-flex items-center justify-center bg-surface-container-high border border-outline text-on-surface hover:border-brushed-bronze transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_back</span>
+              </button>
+              <button type="button" id="review-next" aria-label="Next review" class="w-8 h-8 inline-flex items-center justify-center bg-surface-container-high border border-outline text-on-surface hover:border-brushed-bronze transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <p id="review-quote" data-design-text-token="body-md" class="font-body text-body-md text-on-surface mb-3 text-pretty">
+            “The laser measurement caught a 14mm wall slope our contractor missed. Our matte obsidian kitchen and bronze wardrobes installed cleanly in six days.”
+          </p>
+          <p id="review-author" data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-brushed-bronze">
+            Rohan &amp; Meera Kapoor • Worli, Mumbai
+          </p>
+        </article>
+      </section>
+
+      <!-- 6. Direct Catalogue Box -->
+      <section id="catalogue" class="pt-section pb-8 px-page-margin">
+        <div class="bg-surface-container border border-outline p-gutter-lg rounded-none">
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface mb-1.5">Request 2026 Catalogue</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted mb-5 text-pretty">
+            Receive finish dossiers, module pricing bands, and factory visit slots directly on WhatsApp.
+          </p>
+
+          <form id="catalogue-form" class="flex flex-col gap-4">
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-on-surface-muted">Name</span>
+              <input type="text" name="name" required placeholder="Aarav Mehta" class="w-full bg-surface-container-low border border-outline text-on-surface placeholder-on-surface-muted px-4 py-3 rounded-none font-body text-body-md focus:border-brushed-bronze focus:ring-0">
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-on-surface-muted">City</span>
+              <input type="text" name="city" required placeholder="Mumbai / Bengaluru / Delhi NCR" class="w-full bg-surface-container-low border border-outline text-on-surface placeholder-on-surface-muted px-4 py-3 rounded-none font-body text-body-md focus:border-brushed-bronze focus:ring-0">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-on-surface-muted">Category</span>
+              <select name="category" class="w-full bg-surface-container-low border border-outline text-on-surface px-4 py-3 rounded-none font-body text-body-md focus:border-brushed-bronze focus:ring-0">
+                <option value="Kitchens">Kitchens</option>
+                <option value="Wardrobes">Wardrobes</option>
+                <option value="TV Units">TV Units</option>
+                <option value="Bedroom">Bedroom</option>
+                <option value="Mandir">Mandir</option>
+                <option value="Dining">Dining</option>
+              </select>
+            </label>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-emerald text-on-emerald py-3.5 px-4 rounded-none font-label text-label-lg uppercase tracking-wider transition-opacity duration-state-change hover:opacity-90 mt-1">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Get Brochure on WhatsApp</span>
+            </button>
+
+            <p id="form-feedback" class="hidden font-body text-body-sm text-brushed-bronze text-center pt-1" role="status">
+              Dossier request queued. Our studio concierge will message you on WhatsApp shortly.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sticky Bottom Bar -->
+    <nav aria-label="Direct contact bar" class="fixed bottom-0 left-0 right-0 z-40 max-w-md mx-auto bg-surface-container border-t border-outline grid grid-cols-2">
+      <a href="tel:+919820000000" class="inline-flex items-center justify-center gap-2 bg-surface-container-high text-on-surface py-4 border-r border-outline font-label text-label-lg uppercase tracking-wider hover:text-brushed-bronze transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+        <span data-design-text-token="label-lg">Call</span>
+      </a>
+      <a href="#catalogue" class="inline-flex items-center justify-center gap-2 bg-emerald text-on-emerald py-4 font-label text-label-lg uppercase tracking-wider hover:opacity-90 transition-opacity duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+        <span data-design-text-token="label-lg">WhatsApp</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      // Category tab switcher
+      var tabs = document.querySelectorAll('.category-tab');
+      var panels = document.querySelectorAll('.category-panel');
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var targetId = tab.getAttribute('data-tab-target');
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.setAttribute('tabindex', '-1');
+            t.classList.remove('border-brushed-bronze', 'text-brushed-bronze');
+            t.classList.add('border-transparent', 'text-on-surface-muted');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.setAttribute('tabindex', '0');
+          tab.classList.remove('border-transparent', 'text-on-surface-muted');
+          tab.classList.add('border-brushed-bronze', 'text-brushed-bronze');
+
+          panels.forEach(function (p) {
+            if (p.id === targetId) {
+              p.classList.remove('hidden');
+            } else {
+              p.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Swipeable / steppable client review card
+      var reviews = [
+        {
+          quote: '“The laser measurement caught a 14mm wall slope our contractor missed. Our matte obsidian kitchen and bronze wardrobes installed cleanly in six days.”',
+          author: 'Rohan & Meera Kapoor • Worli, Mumbai'
+        },
+        {
+          quote: '“Seeing the BWP Marine Ply core and Hettich hardware at their factory unit gave us complete confidence. Zero chipping and razor-sharp miters.”',
+          author: 'Vikramaditya Singhania • Sadashivanagar, Bengaluru'
+        },
+        {
+          quote: '“Our backlit bronze jaali mandir and fluted media wall look like they were carved out of a single architectural block.”',
+          author: 'Ananya Deshmukh • Koregaon Park, Pune'
+        }
+      ];
+      var reviewIdx = 0;
+      var quoteEl = document.getElementById('review-quote');
+      var authorEl = document.getElementById('review-author');
+      var prevBtn = document.getElementById('review-prev');
+      var nextBtn = document.getElementById('review-next');
+
+      function renderReview() {
+        if (quoteEl && authorEl) {
+          quoteEl.textContent = reviews[reviewIdx].quote;
+          authorEl.textContent = reviews[reviewIdx].author;
+        }
+      }
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function () {
+          reviewIdx = (reviewIdx - 1 + reviews.length) % reviews.length;
+          renderReview();
+        });
+      }
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+          reviewIdx = (reviewIdx + 1) % reviews.length;
+          renderReview();
+        });
+      }
+
+      // Direct Catalogue form feedback
+      var form = document.getElementById('catalogue-form');
+      var feedback = document.getElementById('form-feedback');
+      if (form && feedback) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          feedback.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

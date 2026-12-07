@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-matte-obsidian: #0A0A0A;
+  --color-surface: #0A0A0A;
+  --color-surface-container-low: #121212;
+  --color-surface-container: #181717;
+  --color-surface-container-high: #222020;
+  --color-on-surface: #F3F0EF;
+  --color-on-surface-muted: #ADABAA;
+  --color-brushed-bronze: #B89365;
+  --color-on-brushed-bronze: #0A0A0A;
+  --color-bronze-subtle: #2A1800;
+  --color-on-bronze-subtle: #E8C08E;
+  --color-emerald-accent: #006D41;
+  --color-on-emerald: #FFFFFF;
+  --color-outline: #2E2C2B;
+  --color-outline-strong: #4F453B;
+  --color-error: #DE3730;
+  --color-on-error: #070707;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0A0A0A;
+    color: #F3F0EF;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
